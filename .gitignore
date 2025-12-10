@@ -1,0 +1,28 @@
+# Output folders
+webp_optimizadas_sin_metadata/
+output/
+*.webp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Image files (only track the script)
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+*.bmp
+*.BMP
+*.tiff
+*.TIFF
